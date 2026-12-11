@@ -1,17 +1,17 @@
 {
   "format_version": 1,
-  "key": "import_regulations",
-  "version": "20261202T023901Z",
-  "resource_id": "d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
-  "resource_name": "דרישות חוקיות - צוים נוספים",
+  "key": "free_import_order",
+  "version": "20261211T023606Z",
+  "resource_id": "a36db570-09f2-4521-8e3d-0290eb839c68",
+  "resource_name": "דרישות חוקיות - צו יבוא חופשי",
   "resource_description": "",
   "resource_format": "CSV",
-  "resource_created": "2023-03-23T16:39:38.349525",
-  "resource_last_modified": "2026-12-01T03:02:34.399812",
-  "resource_metadata_modified": "2026-12-01T03:02:39.691753",
-  "resource_size": 3019682,
-  "resource_hash": "e2872a79142ce6851ce2ac8d92bc8123",
-  "download_url": "https://e.data.gov.il/dataset/15fd7d7f-da3a-461e-94dd-1dfbbec52a22/resource/d9750b40-c0b9-4e05-a08e-ae768a92e9ca/download/d9750b40-c0b9-4e05-a08e-ae768a92e9ca.csv",
+  "resource_created": "2023-03-22T06:22:24.133611",
+  "resource_last_modified": "2026-12-10T03:03:13.361751",
+  "resource_metadata_modified": "2026-12-10T03:03:27.491178",
+  "resource_size": 21643458,
+  "resource_hash": "d1a49f3c8f9d3890c60fc113632f6251",
+  "download_url": "https://e.data.gov.il/dataset/15fd7d7f-da3a-461e-94dd-1dfbbec52a22/resource/a36db570-09f2-4521-8e3d-0290eb839c68/download/a36db570-09f2-4521-8e3d-0290eb839c68.csv",
   "datastore_active": true,
   "dataset_id": "15fd7d7f-da3a-461e-94dd-1dfbbec52a22",
   "dataset_name": "regularityrequirement",
@@ -20,13 +20,13 @@
   "license_id": "other-open",
   "license_title": "Other (Open)",
   "license_url": "",
-  "dataset_metadata_modified": "2026-12-01T03:02:49.210351",
-  "source_url": "https://data.gov.il/dataset/regularityrequirement/resource/d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
-  "metadata_api_url": "https://data.gov.il/api/3/action/resource_show?id=d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
-  "retrieved_at": "2026-12-02T02:39:01Z",
+  "dataset_metadata_modified": "2026-12-10T03:03:27.475001",
+  "source_url": "https://data.gov.il/dataset/regularityrequirement/resource/a36db570-09f2-4521-8e3d-0290eb839c68",
+  "metadata_api_url": "https://data.gov.il/api/3/action/resource_show?id=a36db570-09f2-4521-8e3d-0290eb839c68",
+  "retrieved_at": "2026-12-11T02:36:06Z",
   "retrieval_method": "datastore_search",
-  "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
-  "pages": 1,
+  "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=a36db570-09f2-4521-8e3d-0290eb839c68",
+  "pages": 6,
   "fields": [
     {
       "id": "_id",
@@ -34,11 +34,11 @@
     },
     {
       "id": "RegularityPublicationID",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "RegularityRequirementID",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "CustomsItemFullClassification",
@@ -50,11 +50,15 @@
     },
     {
       "id": "CustomsItemCategoryID",
+      "type": "numeric"
+    },
+    {
+      "id": "EndDate",
       "type": "text"
     },
     {
       "id": "MeasurementUnitID",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "MeasurementUnitDescription",
@@ -62,15 +66,11 @@
     },
     {
       "id": "MaslulMeasurementUnit",
-      "type": "text"
-    },
-    {
-      "id": "EndDate",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "CustomsBookTypeID",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "CustomsBookType",
@@ -86,7 +86,7 @@
     },
     {
       "id": "CustomsItemParent_FullClassification",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "AutonomyRegularityRegionType",
@@ -114,7 +114,7 @@
     },
     {
       "id": "ConfirmationTypeID",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "ConfirmationType",
@@ -125,41 +125,37 @@
       "type": "text"
     },
     {
-      "id": "IsPersonalImportIncluded",
-      "type": "text"
-    },
-    {
       "id": "TrNumber",
-      "type": "text"
+      "type": "numeric"
     },
     {
       "id": "UpdateDate",
       "type": "text"
     }
   ],
-  "row_count": 3729,
+  "row_count": 28860,
   "validation": {
-    "row_count": 3729,
-    "expected_total": 3729,
+    "row_count": 28860,
+    "expected_total": 28860,
     "count_matches_total": true,
     "unique_ids": true,
     "duplicate_ids": 0,
     "id_field": "_id",
     "ids_contiguous_1_to_n": true,
     "schema_consistent": true,
-    "column_count": 27,
-    "previous_row_count": 3728
+    "column_count": 26,
+    "previous_row_count": 28860
   },
   "notes": [],
-  "records_sha256": "f4c7e4c54607811e1cccbcf38be9aed56a34eed606abde13af97f0ff09090e62",
-  "uncompressed_bytes": 5661745,
+  "records_sha256": "757001041dade81aa9bf1f67e089279c42f96c2f896236cba8f64ad6b7d5675a",
+  "uncompressed_bytes": 40897707,
   "file_name": "records.jsonl.gz",
-  "file_sha256": "5274e35ab153dc3931f93142b358966b7a80cf0ec3c05d1546223f46fa8fa0c5",
-  "file_bytes": 445404,
+  "file_sha256": "0cfac8f92bb0d6d0b40da3788f2d99df38be0778d4386435136be8e86f2819a8",
+  "file_bytes": 1821646,
   "encoding": "utf-8",
   "compression": "gzip",
   "record_format": "jsonl (one JSON object per line, values exactly as served by the official API)",
-  "metadata_fingerprint": "314cc86c045a4fd907f6a753d66bf5080ed2f6b392ab201d204f6c56bf93db15",
+  "metadata_fingerprint": "8abc299dd6320e4e74a2ec8503429c4510aa53501a6785c2d8c9a6dac786fcd9",
   "storage": "repo",
-  "path": "snapshots/import_regulations/20261202T023901Z/records.jsonl.gz"
+  "path": "snapshots/free_import_order/20261211T023606Z/records.jsonl.gz"
 }
