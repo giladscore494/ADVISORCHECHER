@@ -25,27 +25,24 @@
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=5536eaa1-2e51-406b-aff6-b9ca02801b7c",
         "resource_last_modified": "2026-12-16T03:02:52.246324",
         "dataset_metadata_modified": "2026-12-16T03:02:57.812345",
-        "metadata_fingerprint": "707863d407a307d1037ee720d47a635f959f1b7f5ba1c59558b602bee92ecdb5",
+        "metadata_fingerprint": "1c2473a3f43723b91d4ed6273d58acf4873dfb446ac5eb9aba0f6801b4ada32e",
         "snapshot_json": "snapshots/customs_tariff/20261217T022843Z/snapshot.json",
-        "verified_at": "2026-12-17T02:28:43Z",
-        "checked_at": "2026-12-17T02:28:43Z"
+        "verified_at": "2026-12-18T02:28:52Z",
+        "checked_at": "2026-12-18T02:28:52Z"
       },
       "versions": [
         "20261202T023836Z",
         "20261217T022843Z"
       ],
       "last_attempt": {
-        "at": "2026-12-17T02:28:43Z",
-        "status": "updated",
-        "message": "New validated snapshot 20261217T022843Z.",
+        "at": "2026-12-18T02:28:52Z",
+        "status": "unchanged",
+        "message": "Full download matched the current snapshot checksum; no new version.",
         "rows": 13172,
-        "version": "20261217T022843Z",
-        "storage": "repo",
-        "file_bytes": 466352,
-        "duration_s": 7.2,
+        "duration_s": 6.8,
         "requests": 7
       },
-      "last_success_at": "2026-12-17T02:28:43Z"
+      "last_success_at": "2026-12-18T02:28:52Z"
     },
     "free_import_order": {
       "resource_id": "a36db570-09f2-4521-8e3d-0290eb839c68",
@@ -74,34 +71,34 @@
         "metadata_fingerprint": "8abc299dd6320e4e74a2ec8503429c4510aa53501a6785c2d8c9a6dac786fcd9",
         "snapshot_json": "snapshots/free_import_order/20261211T023606Z/snapshot.json",
         "verified_at": "2026-12-11T02:36:06Z",
-        "checked_at": "2026-12-17T02:28:51Z"
+        "checked_at": "2026-12-18T02:28:58Z"
       },
       "versions": [
         "20261210T023631Z",
         "20261211T023606Z"
       ],
       "last_attempt": {
-        "at": "2026-12-17T02:28:51Z",
+        "at": "2026-12-18T02:28:58Z",
         "status": "unchanged",
         "message": "Official metadata and row total unchanged; download skipped.",
-        "duration_s": 2.7,
+        "duration_s": 2.8,
         "requests": 3
       },
-      "last_success_at": "2026-12-17T02:28:51Z"
+      "last_success_at": "2026-12-18T02:28:58Z"
     },
     "mandatory_standards": {
       "resource_id": "1a4d94e2-369a-488d-a223-eb1020612fbd",
       "label": "Official standards registry (מאגר תקנים רשמיים)",
       "current": {
-        "version": "20261217T022853Z",
-        "retrieved_at": "2026-12-17T02:28:53Z",
+        "version": "20261218T022901Z",
+        "retrieved_at": "2026-12-18T02:29:01Z",
         "row_count": 565,
-        "records_sha256": "0d60e51b56fb9d8d5b54930cbe42d1861432964c9c60a10ac0cbcab832179261",
-        "file_sha256": "68c6e428686a23202653fefdac153f003dcaf20126f113393fc12520f2e076e7",
-        "file_bytes": 154958,
-        "uncompressed_bytes": 2283389,
+        "records_sha256": "e3f07ee17851ed2cff5d37675eb7263e4cb8ed8274a6d05ae54789b743cbea1e",
+        "file_sha256": "74ec62c4d3d311819520d2b86f5b3c6b26a5bc40ddd0126fe7d060e06b229910",
+        "file_bytes": 154951,
+        "uncompressed_bytes": 2283660,
         "storage": "repo",
-        "path": "snapshots/mandatory_standards/20261217T022853Z/records.jsonl.gz",
+        "path": "snapshots/mandatory_standards/20261218T022901Z/records.jsonl.gz",
         "retrieval_method": "datastore_search",
         "dataset_title": "מאגר תקנים רשמיים",
         "dataset_id": "dda8f0aa-8901-473d-a4d6-8b361aa51417",
@@ -111,29 +108,29 @@
         "license_url": "",
         "source_url": "https://data.gov.il/dataset/mandatory-standards/resource/1a4d94e2-369a-488d-a223-eb1020612fbd",
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=1a4d94e2-369a-488d-a223-eb1020612fbd",
-        "resource_last_modified": "2026-12-16T18:58:59.886723",
-        "dataset_metadata_modified": "2026-12-16T18:59:08.920026",
-        "metadata_fingerprint": "ab9321ee8042cacb3d2739809f11823eb359e046333732443fedc882499feedb",
-        "snapshot_json": "snapshots/mandatory_standards/20261217T022853Z/snapshot.json",
-        "verified_at": "2026-12-17T02:28:53Z",
-        "checked_at": "2026-12-17T02:28:53Z"
+        "resource_last_modified": "2026-12-17T18:58:59.909189",
+        "dataset_metadata_modified": "2026-12-17T18:59:09.186764",
+        "metadata_fingerprint": "238c8e5621de974a250859e4b10ded3c79aa5af1516a5cc87e0c512473449377",
+        "snapshot_json": "snapshots/mandatory_standards/20261218T022901Z/snapshot.json",
+        "verified_at": "2026-12-18T02:29:01Z",
+        "checked_at": "2026-12-18T02:29:01Z"
       },
       "versions": [
-        "20261216T022819Z",
-        "20261217T022853Z"
+        "20261217T022853Z",
+        "20261218T022901Z"
       ],
       "last_attempt": {
-        "at": "2026-12-17T02:28:53Z",
+        "at": "2026-12-18T02:29:01Z",
         "status": "updated",
-        "message": "New validated snapshot 20261217T022853Z.",
+        "message": "New validated snapshot 20261218T022901Z.",
         "rows": 565,
-        "version": "20261217T022853Z",
+        "version": "20261218T022901Z",
         "storage": "repo",
-        "file_bytes": 154958,
-        "duration_s": 5.1,
+        "file_bytes": 154951,
+        "duration_s": 5.7,
         "requests": 5
       },
-      "last_success_at": "2026-12-17T02:28:53Z"
+      "last_success_at": "2026-12-18T02:29:01Z"
     },
     "import_regulations": {
       "resource_id": "d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
@@ -162,20 +159,20 @@
         "metadata_fingerprint": "5421a65477a5fbac162703cf6672f8ef9f14a680682dc1dd1c8c269c02ee06c7",
         "snapshot_json": "snapshots/import_regulations/20261211T023627Z/snapshot.json",
         "verified_at": "2026-12-11T02:36:27Z",
-        "checked_at": "2026-12-17T02:28:58Z"
+        "checked_at": "2026-12-18T02:29:07Z"
       },
       "versions": [
         "20261210T023650Z",
         "20261211T023627Z"
       ],
       "last_attempt": {
-        "at": "2026-12-17T02:28:58Z",
+        "at": "2026-12-18T02:29:07Z",
         "status": "unchanged",
         "message": "Official metadata and row total unchanged; download skipped.",
-        "duration_s": 3.1,
+        "duration_s": 2.8,
         "requests": 3
       },
-      "last_success_at": "2026-12-17T02:28:58Z"
+      "last_success_at": "2026-12-18T02:29:07Z"
     },
     "standards_declarations": {
       "resource_id": "d8611d0e-f5c8-4552-8615-da37e920f07b",
@@ -201,44 +198,44 @@
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d8611d0e-f5c8-4552-8615-da37e920f07b",
         "resource_last_modified": "2026-12-13T18:59:06.649087",
         "dataset_metadata_modified": "2026-12-13T18:59:09.763776",
-        "metadata_fingerprint": "5ef8731d1c9eb461c0e6bbf2af3eae9c4933d98461550ada6350d525c4a67eca",
+        "metadata_fingerprint": "28b493002c9f74936178674dce175943d08e2b0b2c17e865f728a3c1888556c5",
         "snapshot_json": "snapshots/standards_declarations/20261214T023607Z/snapshot.json",
-        "verified_at": "2026-12-17T02:29:02Z",
-        "checked_at": "2026-12-17T02:29:02Z"
+        "verified_at": "2026-12-18T02:29:10Z",
+        "checked_at": "2026-12-18T02:29:10Z"
       },
       "versions": [
         "20261210T023655Z",
         "20261214T023607Z"
       ],
       "last_attempt": {
-        "at": "2026-12-17T02:29:02Z",
+        "at": "2026-12-18T02:29:10Z",
         "status": "unchanged",
         "message": "Full download matched the current snapshot checksum; no new version.",
         "rows": 725,
-        "duration_s": 5.2,
+        "duration_s": 5.1,
         "requests": 5
       },
-      "last_success_at": "2026-12-17T02:29:02Z"
+      "last_success_at": "2026-12-18T02:29:10Z"
     }
   },
-  "generated_at": "2026-12-17T02:29:07Z",
+  "generated_at": "2026-12-18T02:29:15Z",
   "source": {
     "portal": "https://data.gov.il",
     "api": "https://data.gov.il/api/3/action/",
     "terms": "Data retrieved read-only from data.gov.il under each dataset's license."
   },
   "last_run": {
-    "started_at": "2026-12-17T02:28:43Z",
-    "finished_at": "2026-12-17T02:29:07Z",
+    "started_at": "2026-12-18T02:28:52Z",
+    "finished_at": "2026-12-18T02:29:15Z",
     "requests": 23,
     "retries": 0,
     "results": {
-      "customs_tariff": "updated",
+      "customs_tariff": "unchanged",
       "free_import_order": "unchanged",
       "mandatory_standards": "updated",
       "import_regulations": "unchanged",
       "standards_declarations": "unchanged"
     },
-    "github_run_url": "https://github.com/giladscore494/ADVISORCHECHER/actions/runs/49959525850"
+    "github_run_url": "https://github.com/giladscore494/ADVISORCHECHER/actions/runs/50209616095"
   }
 }
