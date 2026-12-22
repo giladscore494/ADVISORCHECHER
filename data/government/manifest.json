@@ -5,15 +5,15 @@
       "resource_id": "5536eaa1-2e51-406b-aff6-b9ca02801b7c",
       "label": "Customs tariff & purchase tax book (ספר סיווג טובין ביבוא - תעריף המכס ומס קניה)",
       "current": {
-        "version": "20261219T022819Z",
-        "retrieved_at": "2026-12-19T02:28:19Z",
+        "version": "20261222T023006Z",
+        "retrieved_at": "2026-12-22T02:30:06Z",
         "row_count": 13172,
-        "records_sha256": "4c918bd9da7c720c6b2bdad16da85c032d7ef0e8cef2c66e21be485f53cfdf5b",
-        "file_sha256": "ee95765adb43f3ed98324f316e955694cb9bd33c4bd6be09c641fdd87db04fa5",
-        "file_bytes": 466384,
+        "records_sha256": "6edf4a988dc718f8f2f39b4d0e0be542ec74f1a19dd404409db94653c46e7117",
+        "file_sha256": "316a686b180271892770793f9f1b9169e73936fd59299d6cd15be6abe0ec0bba",
+        "file_bytes": 466383,
         "uncompressed_bytes": 9332858,
         "storage": "repo",
-        "path": "snapshots/customs_tariff/20261219T022819Z/records.jsonl.gz",
+        "path": "snapshots/customs_tariff/20261222T023006Z/records.jsonl.gz",
         "retrieval_method": "datastore_search",
         "dataset_title": "ספר סיווג טובין ביבוא - Israel Customs Book for import",
         "dataset_id": "3de0e7f0-03e1-4665-b078-da6e87543ed7",
@@ -23,26 +23,29 @@
         "license_url": "",
         "source_url": "https://data.gov.il/dataset/customsbook/resource/5536eaa1-2e51-406b-aff6-b9ca02801b7c",
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=5536eaa1-2e51-406b-aff6-b9ca02801b7c",
-        "resource_last_modified": "2026-12-18T03:01:59.370991",
-        "dataset_metadata_modified": "2026-12-18T03:02:04.970761",
-        "metadata_fingerprint": "2023bc3feb8d473ca830046706f3d69e745cee6afceaf5fc28b551cf9c7b3036",
-        "snapshot_json": "snapshots/customs_tariff/20261219T022819Z/snapshot.json",
-        "verified_at": "2026-12-21T02:30:58Z",
-        "checked_at": "2026-12-21T02:30:58Z"
+        "resource_last_modified": "2026-12-21T03:02:08.878828",
+        "dataset_metadata_modified": "2026-12-21T03:02:17.565161",
+        "metadata_fingerprint": "41df796d9e78059a070f7b108aaa1b85fd17aaaeeb580b409d1efb001e98a096",
+        "snapshot_json": "snapshots/customs_tariff/20261222T023006Z/snapshot.json",
+        "verified_at": "2026-12-22T02:30:06Z",
+        "checked_at": "2026-12-22T02:30:06Z"
       },
       "versions": [
-        "20261217T022843Z",
-        "20261219T022819Z"
+        "20261219T022819Z",
+        "20261222T023006Z"
       ],
       "last_attempt": {
-        "at": "2026-12-21T02:30:58Z",
-        "status": "unchanged",
-        "message": "Full download matched the current snapshot checksum; no new version.",
+        "at": "2026-12-22T02:30:06Z",
+        "status": "updated",
+        "message": "New validated snapshot 20261222T023006Z.",
         "rows": 13172,
-        "duration_s": 10.3,
+        "version": "20261222T023006Z",
+        "storage": "repo",
+        "file_bytes": 466383,
+        "duration_s": 23.0,
         "requests": 7
       },
-      "last_success_at": "2026-12-21T02:30:58Z"
+      "last_success_at": "2026-12-22T02:30:06Z"
     },
     "free_import_order": {
       "resource_id": "a36db570-09f2-4521-8e3d-0290eb839c68",
@@ -71,34 +74,34 @@
         "metadata_fingerprint": "b4c3eee6d34efb0fd4ec895de1991f2017cf2d97c4b386b7d54cb3d4be01d08b",
         "snapshot_json": "snapshots/free_import_order/20261219T022827Z/snapshot.json",
         "verified_at": "2026-12-19T02:28:27Z",
-        "checked_at": "2026-12-21T02:31:08Z"
+        "checked_at": "2026-12-22T02:30:29Z"
       },
       "versions": [
         "20261211T023606Z",
         "20261219T022827Z"
       ],
       "last_attempt": {
-        "at": "2026-12-21T02:31:08Z",
+        "at": "2026-12-22T02:30:29Z",
         "status": "unchanged",
         "message": "Official metadata and row total unchanged; download skipped.",
-        "duration_s": 2.8,
+        "duration_s": 10.1,
         "requests": 3
       },
-      "last_success_at": "2026-12-21T02:31:08Z"
+      "last_success_at": "2026-12-22T02:30:29Z"
     },
     "mandatory_standards": {
       "resource_id": "1a4d94e2-369a-488d-a223-eb1020612fbd",
       "label": "Official standards registry (מאגר תקנים רשמיים)",
       "current": {
-        "version": "20261221T023111Z",
-        "retrieved_at": "2026-12-21T02:31:11Z",
+        "version": "20261222T023039Z",
+        "retrieved_at": "2026-12-22T02:30:39Z",
         "row_count": 565,
-        "records_sha256": "b5e0fb336616fc1d909a7e5403c800cabd7835ee802dd33d5d0ba9da35a7283e",
-        "file_sha256": "97e0072ee1494f4fbdcc654c2d478ed9239870412a9653b236bb1a16acc625a6",
-        "file_bytes": 154938,
-        "uncompressed_bytes": 2284666,
+        "records_sha256": "d822488ed107c1967a0523f0085b033f9225ad1050b42a495aab392763828032",
+        "file_sha256": "95fce50e3f95a902afc1bea8c6c25a4090350dee724ec755633669b1b1dbbd9f",
+        "file_bytes": 154928,
+        "uncompressed_bytes": 2284681,
         "storage": "repo",
-        "path": "snapshots/mandatory_standards/20261221T023111Z/records.jsonl.gz",
+        "path": "snapshots/mandatory_standards/20261222T023039Z/records.jsonl.gz",
         "retrieval_method": "datastore_search",
         "dataset_title": "מאגר תקנים רשמיים",
         "dataset_id": "dda8f0aa-8901-473d-a4d6-8b361aa51417",
@@ -108,29 +111,29 @@
         "license_url": "",
         "source_url": "https://data.gov.il/dataset/mandatory-standards/resource/1a4d94e2-369a-488d-a223-eb1020612fbd",
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=1a4d94e2-369a-488d-a223-eb1020612fbd",
-        "resource_last_modified": "2026-12-20T18:58:59.168678",
-        "dataset_metadata_modified": "2026-12-20T18:59:12.245091",
-        "metadata_fingerprint": "b9775302f81bc7364123da2a95baa81d153c57e86984d5569b5aff1eda373b45",
-        "snapshot_json": "snapshots/mandatory_standards/20261221T023111Z/snapshot.json",
-        "verified_at": "2026-12-21T02:31:11Z",
-        "checked_at": "2026-12-21T02:31:11Z"
+        "resource_last_modified": "2026-12-21T18:58:59.364528",
+        "dataset_metadata_modified": "2026-12-21T18:59:08.973101",
+        "metadata_fingerprint": "6450615cd494197c9bdc932a56d151f25b0684998a9f7a1f684409533f926638",
+        "snapshot_json": "snapshots/mandatory_standards/20261222T023039Z/snapshot.json",
+        "verified_at": "2026-12-22T02:30:39Z",
+        "checked_at": "2026-12-22T02:30:39Z"
       },
       "versions": [
-        "20261218T022901Z",
-        "20261221T023111Z"
+        "20261221T023111Z",
+        "20261222T023039Z"
       ],
       "last_attempt": {
-        "at": "2026-12-21T02:31:11Z",
+        "at": "2026-12-22T02:30:39Z",
         "status": "updated",
-        "message": "New validated snapshot 20261221T023111Z.",
+        "message": "New validated snapshot 20261222T023039Z.",
         "rows": 565,
-        "version": "20261221T023111Z",
+        "version": "20261222T023039Z",
         "storage": "repo",
-        "file_bytes": 154938,
-        "duration_s": 5.8,
+        "file_bytes": 154928,
+        "duration_s": 8.8,
         "requests": 5
       },
-      "last_success_at": "2026-12-21T02:31:11Z"
+      "last_success_at": "2026-12-22T02:30:39Z"
     },
     "import_regulations": {
       "resource_id": "d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
@@ -159,20 +162,20 @@
         "metadata_fingerprint": "e80148e33885014610148b0a80502b90c0e008b1008b50d29a289fd15c767544",
         "snapshot_json": "snapshots/import_regulations/20261211T023627Z/snapshot.json",
         "verified_at": "2026-12-19T02:28:45Z",
-        "checked_at": "2026-12-21T02:31:17Z"
+        "checked_at": "2026-12-22T02:30:48Z"
       },
       "versions": [
         "20261210T023650Z",
         "20261211T023627Z"
       ],
       "last_attempt": {
-        "at": "2026-12-21T02:31:17Z",
+        "at": "2026-12-22T02:30:48Z",
         "status": "unchanged",
         "message": "Official metadata and row total unchanged; download skipped.",
-        "duration_s": 3.0,
+        "duration_s": 4.8,
         "requests": 3
       },
-      "last_success_at": "2026-12-21T02:31:17Z"
+      "last_success_at": "2026-12-22T02:30:48Z"
     },
     "standards_declarations": {
       "resource_id": "d8611d0e-f5c8-4552-8615-da37e920f07b",
@@ -198,47 +201,44 @@
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d8611d0e-f5c8-4552-8615-da37e920f07b",
         "resource_last_modified": "2026-12-20T18:59:08.850907",
         "dataset_metadata_modified": "2026-12-20T18:59:12.245091",
-        "metadata_fingerprint": "c2d7c447b17b255e05e1de2af58beefcd882ae0fcb592539f909d74e8a78adf1",
+        "metadata_fingerprint": "63ca459c9248f559d025d5ac42b65336d6a84584df730a0abdd456b5916b0595",
         "snapshot_json": "snapshots/standards_declarations/20261221T023120Z/snapshot.json",
-        "verified_at": "2026-12-21T02:31:20Z",
-        "checked_at": "2026-12-21T02:31:20Z"
+        "verified_at": "2026-12-22T02:30:53Z",
+        "checked_at": "2026-12-22T02:30:53Z"
       },
       "versions": [
         "20261214T023607Z",
         "20261221T023120Z"
       ],
       "last_attempt": {
-        "at": "2026-12-21T02:31:20Z",
-        "status": "updated",
-        "message": "New validated snapshot 20261221T023120Z.",
+        "at": "2026-12-22T02:30:53Z",
+        "status": "unchanged",
+        "message": "Full download matched the current snapshot checksum; no new version.",
         "rows": 728,
-        "version": "20261221T023120Z",
-        "storage": "repo",
-        "file_bytes": 39941,
-        "duration_s": 5.4,
+        "duration_s": 9.2,
         "requests": 5
       },
-      "last_success_at": "2026-12-21T02:31:20Z"
+      "last_success_at": "2026-12-22T02:30:53Z"
     }
   },
-  "generated_at": "2026-12-21T02:31:25Z",
+  "generated_at": "2026-12-22T02:31:02Z",
   "source": {
     "portal": "https://data.gov.il",
     "api": "https://data.gov.il/api/3/action/",
     "terms": "Data retrieved read-only from data.gov.il under each dataset's license."
   },
   "last_run": {
-    "started_at": "2026-12-21T02:30:58Z",
-    "finished_at": "2026-12-21T02:31:25Z",
+    "started_at": "2026-12-22T02:30:06Z",
+    "finished_at": "2026-12-22T02:31:02Z",
     "requests": 23,
     "retries": 0,
     "results": {
-      "customs_tariff": "unchanged",
+      "customs_tariff": "updated",
       "free_import_order": "unchanged",
       "mandatory_standards": "updated",
       "import_regulations": "unchanged",
-      "standards_declarations": "updated"
+      "standards_declarations": "unchanged"
     },
-    "github_run_url": "https://github.com/giladscore494/ADVISORCHECHER/actions/runs/50714723896"
+    "github_run_url": "https://github.com/giladscore494/ADVISORCHECHER/actions/runs/50954405349"
   }
 }
