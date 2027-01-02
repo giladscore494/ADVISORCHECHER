@@ -5,15 +5,15 @@
       "resource_id": "5536eaa1-2e51-406b-aff6-b9ca02801b7c",
       "label": "Customs tariff & purchase tax book (ספר סיווג טובין ביבוא - תעריף המכס ומס קניה)",
       "current": {
-        "version": "20270101T023036Z",
-        "retrieved_at": "2027-01-01T02:30:36Z",
-        "row_count": 13159,
-        "records_sha256": "a547a11701a12e08ad31d4a90462c120f7219a7377cd4b71a7985349652154dc",
-        "file_sha256": "eb96afd552d13f93b29d2cecf5270117a76b3ec37eb196afda57155a09ff90ae",
-        "file_bytes": 464149,
-        "uncompressed_bytes": 9306496,
+        "version": "20270102T022946Z",
+        "retrieved_at": "2027-01-02T02:29:46Z",
+        "row_count": 13172,
+        "records_sha256": "79bcc224b799b41e223ff5b9995ca41fb5a0b218a42f4ee4f20c99e62941717c",
+        "file_sha256": "4aabed0dc347015b7bb8e1741e39a2cc858de449dd36fd792a0f8257a814b712",
+        "file_bytes": 466291,
+        "uncompressed_bytes": 9331157,
         "storage": "repo",
-        "path": "snapshots/customs_tariff/20270101T023036Z/records.jsonl.gz",
+        "path": "snapshots/customs_tariff/20270102T022946Z/records.jsonl.gz",
         "retrieval_method": "datastore_search",
         "dataset_title": "ספר סיווג טובין ביבוא - Israel Customs Book for import",
         "dataset_id": "3de0e7f0-03e1-4665-b078-da6e87543ed7",
@@ -23,43 +23,43 @@
         "license_url": "",
         "source_url": "https://data.gov.il/dataset/customsbook/resource/5536eaa1-2e51-406b-aff6-b9ca02801b7c",
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=5536eaa1-2e51-406b-aff6-b9ca02801b7c",
-        "resource_last_modified": "2026-12-31T03:03:06.392602",
-        "dataset_metadata_modified": "2026-12-31T03:03:11.846849",
-        "metadata_fingerprint": "7dae889083047b4138a0212adabdcf0a13a0e638d31ef94f6d10f22520a0c58d",
-        "snapshot_json": "snapshots/customs_tariff/20270101T023036Z/snapshot.json",
-        "verified_at": "2027-01-01T02:30:36Z",
-        "checked_at": "2027-01-01T02:30:36Z"
+        "resource_last_modified": "2027-01-01T03:02:37.089778",
+        "dataset_metadata_modified": "2027-01-01T03:02:42.175212",
+        "metadata_fingerprint": "97af5b8f9c6b6acdd327a0b055eb93d3358d997cfc5efa124c940ed6a97f6bf0",
+        "snapshot_json": "snapshots/customs_tariff/20270102T022946Z/snapshot.json",
+        "verified_at": "2027-01-02T02:29:46Z",
+        "checked_at": "2027-01-02T02:29:46Z"
       },
       "versions": [
-        "20261230T023031Z",
-        "20270101T023036Z"
+        "20270101T023036Z",
+        "20270102T022946Z"
       ],
       "last_attempt": {
-        "at": "2027-01-01T02:30:36Z",
+        "at": "2027-01-02T02:29:46Z",
         "status": "updated",
-        "message": "New validated snapshot 20270101T023036Z.",
-        "rows": 13159,
-        "version": "20270101T023036Z",
+        "message": "New validated snapshot 20270102T022946Z.",
+        "rows": 13172,
+        "version": "20270102T022946Z",
         "storage": "repo",
-        "file_bytes": 464149,
-        "duration_s": 11.5,
+        "file_bytes": 466291,
+        "duration_s": 8.0,
         "requests": 7
       },
-      "last_success_at": "2027-01-01T02:30:36Z"
+      "last_success_at": "2027-01-02T02:29:46Z"
     },
     "free_import_order": {
       "resource_id": "a36db570-09f2-4521-8e3d-0290eb839c68",
       "label": "Legal requirements - Free Import Order (דרישות חוקיות - צו יבוא חופשי)",
       "current": {
-        "version": "20261230T023039Z",
-        "retrieved_at": "2026-12-30T02:30:39Z",
+        "version": "20270102T022954Z",
+        "retrieved_at": "2027-01-02T02:29:54Z",
         "row_count": 28773,
-        "records_sha256": "ac1f21be743f8ef04920615a753c9182d551535abf7f9f41752d1f1251302817",
-        "file_sha256": "2b4f4e7c94cc5ff24e79b1d5931789790127a4a3488a3be12e97f30b34b1c1f7",
-        "file_bytes": 1819767,
-        "uncompressed_bytes": 40757808,
+        "records_sha256": "358e4034603a162d941491a3017d586928525dda1bf7264371f1d87cfdcb5414",
+        "file_sha256": "20877bd67a13d7b1c59db7b69123ca441d597a3c5de6b4469150ded54b063788",
+        "file_bytes": 1818368,
+        "uncompressed_bytes": 40757852,
         "storage": "repo",
-        "path": "snapshots/free_import_order/20261230T023039Z/records.jsonl.gz",
+        "path": "snapshots/free_import_order/20270102T022954Z/records.jsonl.gz",
         "retrieval_method": "datastore_search",
         "dataset_title": "דרישות חוקיות - יבוא ויצוא טובין",
         "dataset_id": "15fd7d7f-da3a-461e-94dd-1dfbbec52a22",
@@ -69,25 +69,29 @@
         "license_url": "",
         "source_url": "https://data.gov.il/dataset/regularityrequirement/resource/a36db570-09f2-4521-8e3d-0290eb839c68",
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=a36db570-09f2-4521-8e3d-0290eb839c68",
-        "resource_last_modified": "2026-12-29T03:03:23.553250",
-        "dataset_metadata_modified": "2026-12-29T03:03:37.261721",
-        "metadata_fingerprint": "f5578903a0fc199054747f008f318ed3a01f5d44c1f68389e2773e92ec0b03a0",
-        "snapshot_json": "snapshots/free_import_order/20261230T023039Z/snapshot.json",
-        "verified_at": "2026-12-30T02:30:39Z",
-        "checked_at": "2027-01-01T02:30:48Z"
+        "resource_last_modified": "2027-01-01T03:02:56.671291",
+        "dataset_metadata_modified": "2027-01-01T03:03:15.211831",
+        "metadata_fingerprint": "24ecc67963da44b11b60a4c8cb58f2f11ddd0694343757b89e48efedcb537940",
+        "snapshot_json": "snapshots/free_import_order/20270102T022954Z/snapshot.json",
+        "verified_at": "2027-01-02T02:29:54Z",
+        "checked_at": "2027-01-02T02:29:54Z"
       },
       "versions": [
-        "20261219T022827Z",
-        "20261230T023039Z"
+        "20261230T023039Z",
+        "20270102T022954Z"
       ],
       "last_attempt": {
-        "at": "2027-01-01T02:30:48Z",
-        "status": "unchanged",
-        "message": "Official metadata and row total unchanged; download skipped.",
-        "duration_s": 2.7,
-        "requests": 3
+        "at": "2027-01-02T02:29:54Z",
+        "status": "updated",
+        "message": "New validated snapshot 20270102T022954Z.",
+        "rows": 28773,
+        "version": "20270102T022954Z",
+        "storage": "repo",
+        "file_bytes": 1818368,
+        "duration_s": 12.4,
+        "requests": 10
       },
-      "last_success_at": "2027-01-01T02:30:48Z"
+      "last_success_at": "2027-01-02T02:29:54Z"
     },
     "mandatory_standards": {
       "resource_id": "1a4d94e2-369a-488d-a223-eb1020612fbd",
@@ -113,41 +117,38 @@
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=1a4d94e2-369a-488d-a223-eb1020612fbd",
         "resource_last_modified": "2026-12-31T18:59:00.863999",
         "dataset_metadata_modified": "2026-12-31T18:59:08.278645",
-        "metadata_fingerprint": "2b7823f7468309d07d6827b6de86413c4e105bc07fda54cbbfa49228c5ca36aa",
+        "metadata_fingerprint": "cc29f7b8e9fb882c8b421e4f926803765c54696210ac3ae6c1b06b117d3fcef6",
         "snapshot_json": "snapshots/mandatory_standards/20270101T023050Z/snapshot.json",
-        "verified_at": "2027-01-01T02:30:50Z",
-        "checked_at": "2027-01-01T02:30:50Z"
+        "verified_at": "2027-01-02T02:30:06Z",
+        "checked_at": "2027-01-02T02:30:06Z"
       },
       "versions": [
         "20261231T023021Z",
         "20270101T023050Z"
       ],
       "last_attempt": {
-        "at": "2027-01-01T02:30:50Z",
-        "status": "updated",
-        "message": "New validated snapshot 20270101T023050Z.",
+        "at": "2027-01-02T02:30:06Z",
+        "status": "unchanged",
+        "message": "Full download matched the current snapshot checksum; no new version.",
         "rows": 571,
-        "version": "20270101T023050Z",
-        "storage": "repo",
-        "file_bytes": 158210,
-        "duration_s": 11.6,
+        "duration_s": 4.5,
         "requests": 5
       },
-      "last_success_at": "2027-01-01T02:30:50Z"
+      "last_success_at": "2027-01-02T02:30:06Z"
     },
     "import_regulations": {
       "resource_id": "d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
       "label": "Legal requirements - additional orders (דרישות חוקיות - צוים נוספים)",
       "current": {
-        "version": "20261211T023627Z",
-        "retrieved_at": "2026-12-11T02:36:27Z",
-        "row_count": 3736,
-        "records_sha256": "e102be8f8daf967e19b4b62579bb3dc1a1e0c700ce7e68a2c79ee22d1c5928ae",
-        "file_sha256": "a090d16a56d8bbe476e544ee85d9429c5fde22e670e64e14c2e67ba63bba3107",
-        "file_bytes": 446164,
-        "uncompressed_bytes": 5671441,
+        "version": "20270102T023011Z",
+        "retrieved_at": "2027-01-02T02:30:11Z",
+        "row_count": 3738,
+        "records_sha256": "b37368cdade7109c7c3504298cdc29c91a1596500d4d50149a70b1db3d20f1e4",
+        "file_sha256": "73224d652333d69b1426cda25c651c04c347194973e59ba7b2d1b33ddeae7331",
+        "file_bytes": 446643,
+        "uncompressed_bytes": 5674334,
         "storage": "repo",
-        "path": "snapshots/import_regulations/20261211T023627Z/records.jsonl.gz",
+        "path": "snapshots/import_regulations/20270102T023011Z/records.jsonl.gz",
         "retrieval_method": "datastore_search",
         "dataset_title": "דרישות חוקיות - יבוא ויצוא טובין",
         "dataset_id": "15fd7d7f-da3a-461e-94dd-1dfbbec52a22",
@@ -157,25 +158,29 @@
         "license_url": "",
         "source_url": "https://data.gov.il/dataset/regularityrequirement/resource/d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d9750b40-c0b9-4e05-a08e-ae768a92e9ca",
-        "resource_last_modified": "2026-12-10T03:03:16.961492",
-        "dataset_metadata_modified": "2026-12-10T03:03:27.475001",
-        "metadata_fingerprint": "6ad937d0955f38af01c19d8dfa3acdba5089446c44cf5b6a86583823159af25a",
-        "snapshot_json": "snapshots/import_regulations/20261211T023627Z/snapshot.json",
-        "verified_at": "2026-12-30T02:30:57Z",
-        "checked_at": "2027-01-01T02:31:02Z"
+        "resource_last_modified": "2027-01-01T03:03:00.348355",
+        "dataset_metadata_modified": "2027-01-01T03:03:15.211831",
+        "metadata_fingerprint": "b9feec9415f9a7029bac1eae9297370cb0744d5a985c4d80238077c73bd45947",
+        "snapshot_json": "snapshots/import_regulations/20270102T023011Z/snapshot.json",
+        "verified_at": "2027-01-02T02:30:11Z",
+        "checked_at": "2027-01-02T02:30:11Z"
       },
       "versions": [
-        "20261210T023650Z",
-        "20261211T023627Z"
+        "20261211T023627Z",
+        "20270102T023011Z"
       ],
       "last_attempt": {
-        "at": "2027-01-01T02:31:02Z",
-        "status": "unchanged",
-        "message": "Official metadata and row total unchanged; download skipped.",
-        "duration_s": 3.1,
-        "requests": 3
+        "at": "2027-01-02T02:30:11Z",
+        "status": "updated",
+        "message": "New validated snapshot 20270102T023011Z.",
+        "rows": 3738,
+        "version": "20270102T023011Z",
+        "storage": "repo",
+        "file_bytes": 446643,
+        "duration_s": 5.3,
+        "requests": 5
       },
-      "last_success_at": "2027-01-01T02:31:02Z"
+      "last_success_at": "2027-01-02T02:30:11Z"
     },
     "standards_declarations": {
       "resource_id": "d8611d0e-f5c8-4552-8615-da37e920f07b",
@@ -201,47 +206,44 @@
         "data_api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d8611d0e-f5c8-4552-8615-da37e920f07b",
         "resource_last_modified": "2026-12-31T12:24:55.338845",
         "dataset_metadata_modified": "2026-12-31T18:59:08.278645",
-        "metadata_fingerprint": "99fb215db5f2761ff55a1d8a67e7bcec4e4b8480ca1375171c8a8eb21726b2e3",
+        "metadata_fingerprint": "dea523f20f082a11e104c68059e6c8fff98f1ee6c23ed94b35ed443480b5a3c7",
         "snapshot_json": "snapshots/standards_declarations/20270101T023105Z/snapshot.json",
-        "verified_at": "2027-01-01T02:31:05Z",
-        "checked_at": "2027-01-01T02:31:05Z"
+        "verified_at": "2027-01-02T02:30:16Z",
+        "checked_at": "2027-01-02T02:30:16Z"
       },
       "versions": [
         "20261230T023103Z",
         "20270101T023105Z"
       ],
       "last_attempt": {
-        "at": "2027-01-01T02:31:05Z",
-        "status": "updated",
-        "message": "New validated snapshot 20270101T023105Z.",
+        "at": "2027-01-02T02:30:16Z",
+        "status": "unchanged",
+        "message": "Full download matched the current snapshot checksum; no new version.",
         "rows": 729,
-        "version": "20270101T023105Z",
-        "storage": "repo",
-        "file_bytes": 40276,
-        "duration_s": 5.3,
+        "duration_s": 5.2,
         "requests": 5
       },
-      "last_success_at": "2027-01-01T02:31:05Z"
+      "last_success_at": "2027-01-02T02:30:16Z"
     }
   },
-  "generated_at": "2027-01-01T02:31:10Z",
+  "generated_at": "2027-01-02T02:30:21Z",
   "source": {
     "portal": "https://data.gov.il",
     "api": "https://data.gov.il/api/3/action/",
     "terms": "Data retrieved read-only from data.gov.il under each dataset's license."
   },
   "last_run": {
-    "started_at": "2027-01-01T02:30:36Z",
-    "finished_at": "2027-01-01T02:31:10Z",
-    "requests": 23,
+    "started_at": "2027-01-02T02:29:46Z",
+    "finished_at": "2027-01-02T02:30:21Z",
+    "requests": 32,
     "retries": 0,
     "results": {
       "customs_tariff": "updated",
-      "free_import_order": "unchanged",
-      "mandatory_standards": "updated",
-      "import_regulations": "unchanged",
-      "standards_declarations": "updated"
+      "free_import_order": "updated",
+      "mandatory_standards": "unchanged",
+      "import_regulations": "updated",
+      "standards_declarations": "unchanged"
     },
-    "github_run_url": "https://github.com/giladscore494/ADVISORCHECHER/actions/runs/53076103426"
+    "github_run_url": "https://github.com/giladscore494/ADVISORCHECHER/actions/runs/53235943448"
   }
 }
